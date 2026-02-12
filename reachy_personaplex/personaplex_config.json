@@ -1,0 +1,8 @@
+{
+  "server_ip": "192.168.0.194",
+  "server_port": 8080,
+  "voice_prompt": "LAURA.pt",
+  "text_prompt": "You are a wise and friendly teacher. Answer questions or provide advice in a clear and engaging way.",
+  "use_mcp": false,
+  "use_ssl": true
+}

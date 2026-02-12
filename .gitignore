@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+.venv/
+.env
+*.wav
+*.DS_Store
+
+# Client
+client/node_modules/
+client/dist/
+
+# Debug
+/tmp/personaplex_debug.log
